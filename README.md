@@ -1,55 +1,30 @@
+# Hi 👋, I'm Nazlıcan
 
-<h1 align="center">Hi 👋, I'm Nazlıcan</h1>
-<h3 align="center">Backend Developer in Progress | Java & SQL</h3>
+**Software Engineering Student · Aspiring Data Scientist**
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineering+Student;Backend+Developer+in+Progress;Java+%7C+SQL+%7C+OOP;Building+Real+World+Projects&center=true&width=500&height=45">
-</p>
-
----
+I'm a 3rd year Software Engineering student working toward a career in data science. I enjoy problem solving, writing clean and logical code, and learning how data can answer real questions.
 
 ## 🚀 About Me
 
-- 🎓 3rd Year Software Engineering Student  
-- 🧠 Strong interest in **backend systems & problem solving**  
-- ⚙️ Currently learning **Advanced Java & SQL**  
-- 🎯 Goal: Becoming a **Full-Stack Developer**  
-- 💡 Focused on writing clean and logical code  
+- 🎓 3rd year Software Engineering student
+- 🎯 Goal: working in data science
+- 🧠 Interested in natural language processing and problem solving
+- 🌱 Currently improving my SQL, HTML and CSS
 
----
+## 🛠️ Languages & Tools
 
-## 🛠️ Tech Stack
-
-**Languages & Core:**
-- 💻 C (Advanced)
-- ☕ Java (OOP - Intermediate/Advanced)
-
-**Learning:**
-- 🗄️ SQL (Beginner)
-- 🌐 HTML & CSS (Beginner)
-
----
-
-## 📌 Projects
-
-### 🏦 Bank Simulation System (Java OOP)
-- Customer transaction system  
-- Queue (line) management logic  
-- Random transaction generator  
-- ID validation system  
-- Fully built with Object-Oriented Programming principles  
-
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nazlicankirman" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Nazlıcan-blue?style=for-the-badge&logo=linkedin">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nazlıcan_Kirman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazlicankirman)
 
 ---
 
-⭐️ From Nazlıcan | Always learning, always building
-
+⭐️ Always learning, always building.
